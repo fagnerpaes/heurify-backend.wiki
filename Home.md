@@ -245,10 +245,9 @@ Você quer:
 
 ## Links Rápidos
 
-- **Repositório:** [github.com/heurify/heurify-backend](https://github.com/heurify/heurify-backend)
-- **Issues:** [Rastreie tarefas](https://github.com/heurify/heurify-backend/issues)
-- **Documentação API:** Ver Swagger em `/docs/api` após iniciar servidor
-- **Comunidade:** Discussões em GitHub
+- **Repositório:** [[github.com/heurify/heurify-backend](https://github.com/fagnerpaes/heurify-backend)](https://github.com/fagnerpaes/heurify-backend) 
+- **Issues:** [Rastreie tarefas](https://github.com/fagnerpaes/heurify-backend/issues)
+- **Documentação API:** Ver Swagger em 'http://localhost:3000/docs/'  após iniciar servidor
 
 ---
 
