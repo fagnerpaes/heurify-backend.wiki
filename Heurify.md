@@ -85,4 +85,4 @@ Participe em `[[Governança]]`.
 
 ---
 
-*Última atualização: [data atual]. Edite esta página para contribuir.*
+*Última atualização: 03/05/2026. Edite esta página para contribuir.*
