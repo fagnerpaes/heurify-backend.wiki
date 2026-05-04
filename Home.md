@@ -198,30 +198,6 @@ Você quer:
 - Detecção de sobreposição
 - Análise preditiva
 
-**Detalhes:** Ver [[Roadmap]]
-
----
-
-## Começar Agora
-
-### Para Usuários
-1. Leia [[Onboarding]]
-2. Explore o catálogo de heurísticas
-3. Crie seu primeiro charter
-4. Execute uma sessão SBTM
-
-### Para Desenvolvedores
-1. Leia [[Arquitetura]]
-2. Configure o ambiente ([Onboarding - Dev Setup](./Onboarding.md#dev-setup))
-3. Explore o código em `src/`
-4. Rode os testes: `npm test`
-
-### Para Contribuidores
-1. Leia [[Guia de Contribuição]]
-2. Escolha uma heurística para compartilhar
-3. Abra um Pull Request
-4. Aguarde revisão da comunidade
-
 ---
 
 ## Princípios do Projeto
@@ -234,28 +210,13 @@ Você quer:
 
 ---
 
-## Governança
-
-- **Licença:** MIT
-- **Mantainer:** Comunidade open source
-- **Contribuições:** Via GitHub Pull Requests
-- **Código de Conduta:** [[Governança]]
-
----
-
 ## Links Rápidos
 
-- **Repositório:** [[github.com/heurify/heurify-backend](https://github.com/fagnerpaes/heurify-backend)](https://github.com/fagnerpaes/heurify-backend) 
+- **Repositório:** [heurify-backend](https://github.com/fagnerpaes/heurify-backend) 
 - **Issues:** [Rastreie tarefas](https://github.com/fagnerpaes/heurify-backend/issues)
 - **Documentação API:** Ver Swagger em 'http://localhost:3000/docs/'  após iniciar servidor
 
+
 ---
-
-## Dúvidas?
-
-- **Técnicas:** Veja [[Heurísticas de VADER]]
-- **Como Usar:** Veja [[Onboarding]]
-- **Como Contribuir:** Veja [[Guia de Contribuição]]
-- **Detalhes Arquitetura:** Veja [[Arquitetura]]
 
 **Bem-vindo ao Heurify! 🚀**
