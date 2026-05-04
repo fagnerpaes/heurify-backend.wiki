@@ -169,7 +169,7 @@ Você quer:
 
 ## Roadmap de Evolução
 
-### ✅ Fase 1: MVP (Maio 2026)
+### ✅ Fase 1: MVP BackEnd (Maio 2026)
 
 - Autenticação JWT
 - CRUD de heurísticas
