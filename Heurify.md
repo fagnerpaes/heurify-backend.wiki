@@ -1,6 +1,4 @@
-# Heurify
-
-Bem-vindo à **Wiki oficial do Heurify**! 🎉
+Bem-vindo à **Wiki oficial do Heurify**! 
 
 Esta é a porta de entrada para toda a documentação do projeto. Aqui você encontra visão geral, guias técnicos, negócios e tudo o que precisa para contribuir ou usar a plataforma.
 
@@ -10,7 +8,7 @@ Heurify é uma plataforma **open source** para gestão de heurísticas de teste.
 
 - **Repositórios principais**:
   - [heurify-docs](https://github.com/heurify/heurify-docs) (documentação)
-  - [heurify-frontend](https://github.com/heurify/heurify-frontend)
+  - [heurify-frontend](https://github.com/heurify/heurify-frontend) 
   - [heurify-backend](https://github.com/heurify/heurify-backend)
 
 ## Para quem é a plataforma?
